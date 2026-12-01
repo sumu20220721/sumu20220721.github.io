@@ -18,10 +18,16 @@ nav:
   fixed: false
 
 menu:
-  # Home: / || fas fa-home
-  # List||fas fa-list:
-  #   Music: /music/ || fas fa-music
-  #   Movie: /movies/ || fas fa-video
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  列表||fas fa-list || hide:
+    音乐: /music/ || fas fa-music
+    照片: /Gallery/ || fas fa-images
+    影片: /movies/ || fas fa-video
+  友链: /link/ || fas fa-link
+  关于: /about/ || fas fa-heart
 
 # --------------------------------------
 # Code Blocks Settings
@@ -32,7 +38,7 @@ code_blocks:
   theme: light
   macStyle: false
   # Code block height limit (unit: px)
-  height_limit: false
+  height_limit: 230
   word_wrap: false
 
   # Toolbar
@@ -46,8 +52,7 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
-  # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
+  # fas fa-envelope: mailto:sumu20220721@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
 # Image Settings
@@ -56,23 +61,23 @@ social:
 favicon: /img/favicon.png
 
 avatar:
-  img: /img/butterfly-icon.png
+  img: /img/face.jpg
   effect: false
 
 # Disable all banner images
-disable_top_img: false
+disable_top_img: false 
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img:
+default_cover: /img/background.jpg
 
 # The banner image of index page
-index_img:
+index_img: 
 
 # The banner image of archive page
-archive_img:
+archive_img: /img/background.jpg
 
 # Note: tag page, not tags page
-tag_img:
+tag_img: /img/background.jpg
 
 # The banner image of tag page, you can set the banner image for each tag
 # Format:
@@ -92,7 +97,20 @@ footer_img: false
 
 # Website Background
 # Can set it to color or image url
-background:
+background: /img/background.jpg
+
+# 背景附加设置
+background_settings:
+  fixed: true       # 背景固定（不随页面滚动）
+  size: cover       # 背景覆盖整个屏幕
+  position: center  # 背景居中
+  repeat: no-repeat # 背景不重复
+
+# ======================
+# 禁用主题颜色背景（避免冲突）
+# ======================
+theme_color:
+  enable: false
 
 cover:
   # Disable the cover or not
@@ -100,9 +118,12 @@ cover:
   aside_enable: true
   archives_enable: true
   # When cover is not set, the default cover is displayed
-  default_cover:
+  default_cover: 
     # - xxx.jpg
-
+    - /img/cover1.png
+    - /img/cover2.png
+    - /img/cover3.png
+    
 # Replace Broken Images
 error_img:
   flink: /img/friend_404.gif
@@ -118,11 +139,11 @@ post_meta:
   # Home Page
   page:
     # Choose: created / updated / both
-    date_type: created
+    date_type: both
     # Choose: date / relative
     date_format: date
-    categories: true
-    tags: false
+    categories: false
+    tags: ture
     label: true
   post:
     # Choose: left / center
@@ -148,22 +169,21 @@ index_top_img_height:
 
 # The subtitle on homepage
 subtitle:
-  enable: false
-  # Typewriter Effect
+  enable: true
+  # Typewriter Effect (打字效果)
   effect: true
-  # Customize typed.js
-  # https://github.com/mattboldt/typed.js/#customization
-  typed_option:
-  # Source - Call the third-party service API (Chinese only)
-  # It will show the source first, then show the content of sub
-  # Choose: false/1/2/3
-  # false - disable the function
-  # 1 - hitokoto.cn
-  # 2 - https://api.aa1.cn/doc/yiyan.html
-  # 3 - jinrishici.com
+  # loop (循環打字)
+  loop: true
+  # source 調用第三方服務
+  # source: false 關閉調用
+  # source: 1  調用一言網的一句話（簡體） https://hitokoto.cn/
+  # source: 2  調用一句網（簡體） http://yijuzhan.com/
+  # source: 3  調用今日詩詞（簡體） https://www.jinrishici.com/
+  # subtitle 會先顯示 source , 再顯示 sub 的內容
   source: false
-  # If you close the typewriter effect, the subtitle will only show the first line of sub
+  # 如果關閉打字效果，subtitle 只會顯示 sub 的第一行文字
   sub:
+    - たとえ十年でも たとえ百年でも
 
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
@@ -199,7 +219,7 @@ toc:
   scroll_percent: true
 
 post_copyright:
-  enable: true
+  enable: false
   decode: false
   author_href:
   license: CC BY-NC-SA 4.0
@@ -220,10 +240,10 @@ reward:
 # Post edit
 # Easily browse and edit blog source code online.
 post_edit:
-  enable: false
+  enable: true
   # url: https://github.com/user-name/repo-name/edit/branch-name/subdirectory-name/
   # For example: https://github.com/jerryc127/butterfly.js.org/edit/main/source/
-  url:
+  url: https://github.com/sumu20220721/sumu20220721.github.io/edit/main/source/
 
 # Related Articles
 related_post:
@@ -237,7 +257,7 @@ related_post:
 # 1: The 'next post' will link to old post
 # 2: The 'next post' will link to new post
 # false: disable pagination
-post_pagination: 1
+post_pagination: 2
 
 # Displays outdated notice for a post
 noticeOutdate:
@@ -263,7 +283,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text:
+  custom_text: 住住的未满阁楼
 
 # --------------------------------------
 # Aside Settings
@@ -278,7 +298,7 @@ aside:
   # Position: left / right
   position: right
   display:
-    archive: true
+    archive: false
     tag: true
     category: true
   card_author:
@@ -286,14 +306,17 @@ aside:
     description:
     button:
       enable: true
-      icon: fab fa-github
-      text: Follow Me
-      link: https://github.com/xxxxxx
+      icon: 
+      text: 点点木鱼
+      link: 
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: |
+      <div style="text-align:center;font-weight:bold;color:#464646;padding:10px 0">
+        是永远的吗<br>是真实的吗<br>时光的流逝<br>会一直持续吗
+      </div>
   card_recent_post:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 5
     # Sort: date / updated
@@ -309,12 +332,12 @@ aside:
   card_categories:
     enable: true
     # If set 0 will show all
-    limit: 8
+    limit: 3
     # Choose: none / true / false
     expand: none
     sort_order:
   card_tags:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 40
     color: false
@@ -343,7 +366,7 @@ aside:
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: -1
   card_webinfo:
-    enable: true
+    enable: false
     post_count: true
     last_push_date: true
     sort_order:
@@ -361,7 +384,7 @@ rightside_bottom:
 
 # Conversion between Traditional and Simplified Chinese
 translate:
-  enable: false
+  enable: true
   # The text of a button
   default: 繁
   # the language of website (1 - Traditional Chinese/ 2 - Simplified Chinese）
@@ -427,7 +450,7 @@ copy:
 
 # Need to install the hexo-wordcount plugin
 wordcount:
-  enable: false
+  enable: true
   # Display the word count of the article in post meta
   post_wordcount: true
   # Display the time to read the article in post meta
@@ -472,7 +495,7 @@ math:
 search:
   # Choose: algolia_search / local_search / docsearch
   # leave it empty if you don't need search
-  use:
+  use: local_search
   placeholder:
 
   # Algolia Search
@@ -483,7 +506,7 @@ search:
   # Local Search
   local_search:
     # Preload the search data when the page loads.
-    preload: false
+    preload: true
     # Show top n results per article, show all results by setting to -1
     top_n_per_article: 1
     # Unescape html strings to the readable one.
@@ -505,7 +528,7 @@ search:
 share:
   # Choose: sharejs / addtoany
   # Leave it empty if you don't need share
-  use: sharejs
+  use: 
 
   # Share.js
   # https://github.com/overtrue/share.js
@@ -986,26 +1009,26 @@ aplayerInject:
 # https://github.com/polonel/SnackBar
 # position: top-left / top-center / top-right / bottom-left / bottom-center / bottom-right
 snackbar:
-  enable: false
-  position: bottom-left
+  enable: true
+  position: top-right
   # The background color of Toast Notification in light mode and dark mode
   bg_light: '#49b1f5'
   bg_dark: '#1f1f1f'
 
 # Instant.page
 # https://instant.page/
-instantpage: false
+instantpage: true
 
 # Lazyload
 # https://github.com/verlok/vanilla-lazyload
 lazyload:
-  enable: false
+  enable: true
   # Use browser's native lazyload instead of vanilla-lazyload
   native: false
   # Specify the field to use lazyload (site or post)
   field: site
   placeholder:
-  blur: false
+  blur: true
 
 # PWA
 # See https://github.com/JLHwung/hexo-offline
@@ -1043,6 +1066,8 @@ css_prefix: true
 inject:
   head:
     # - <link rel="stylesheet" href="/xxx.css">
+    - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
+    - <link rel="preload" href="/css/fontawesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
   bottom:
     # - <script src="xxxx"></script>
 

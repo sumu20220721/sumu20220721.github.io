@@ -4,16 +4,16 @@
 
 # Site
 title: 未满阁楼
-subtitle: '清风不识字，何故乱翻书'
+subtitle: 'sumu'
 description: ''
 keywords:
-author: Sumu
+author: 住住
 language: zh-CN
 timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://sumu20220721.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -97,6 +97,7 @@ ignore:
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: butterfly
+butterfly: _config.butterfly.yml
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
@@ -104,3 +105,56 @@ deploy:
   type: git
   repo: https://github.com/sumu20220721/sumu20220721.github.io.git
   branch: main
+
+search:
+  path: search.xml
+  field: all
+  content: true
+  
+magnet:
+  enable: true
+  priority: 1
+  enable_page: /
+  type: categories
+  devide: 2
+  display:
+    - name: 【U字】你的名字
+      display_name: 【U字】你的名字
+      icon: 📒
+    - name: 【U字】想拥抱的只有你
+      display_name: 【U字】想拥抱的只有你
+      icon: 📒
+    - name: 【U字】短篇合集
+      display_name: 【U字】短篇合集
+      icon: 📒
+    - name: 开发手记
+      display_name: 开发手记
+      icon: 📒
+  color_setting:
+    text_color: black
+    text_hover_color: white
+    background_color: "#f2f2f2"
+    background_hover_color: "#95521F"
+  layout:
+    type: id
+    name: recent-posts
+    index: 0
+  temple_html: '<div class="recent-post-item" style="width:100%;height: auto"><div id="catalog_magnet">${temple_html_item}</div></div>'
+  plus_style: ""
+  
+# hexo-butterfly-swiper
+# see https://akilar.top/posts/8e1264d1/
+swiper:
+  enable: true # 开关
+  priority: 5 #过滤器优先权
+  enable_page:  # 应用页面
+  timemode: date #date/updated
+  layout: # 挂载容器类型
+    type: id
+    name: recent-posts
+    index: 0
+  default_descr: 再怎么看我也不知道怎么描述它的啦！
+  swiper_css: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.css #swiper css依赖
+  swiper_js: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.js #swiper js依赖
+  custom_css: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiperstyle.css # 适配主题样式补丁
+  custom_js: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper_init.js # swiper初始化方法
