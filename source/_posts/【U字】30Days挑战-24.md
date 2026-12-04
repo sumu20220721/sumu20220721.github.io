@@ -4,6 +4,7 @@ date: 2026-11-06 17:40:36
 tags: U字工事
 categories: 文手30天挑战
 cover: /img/Disney.jpg
+swiper_index: 7
 ---
 # <center>给自己的本命写首角色歌词</center>
 >*BGM: 浅草キッド - 北野武*
