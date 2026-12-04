@@ -8,6 +8,7 @@ cover: /img/Disney.jpg
 # <center>给自己的本命写首角色歌词</center>
 >*BGM: 浅草キッド - 北野武*
 {% meting "433675" "netease" "song" %}
+{% aplayer "浅草キッド" "北野武" "https://music.163.com/song/media/outer/url?id=433675.mp3" %}
 
 
 在隅田川看到 落花随水流
