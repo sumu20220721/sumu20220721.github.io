@@ -1,8 +1,5 @@
 ---
 title: 【U字】30Days挑战-23
-music:
-  id: 477310237    # 网易云歌曲/歌单的ID
-  type: song    # song 是单曲，playlist 是歌单
 date: 2026-11-05 17:40:32
 tags: U字工事
 categories: 文手30天挑战
@@ -10,6 +7,7 @@ cover: /img/Disney.jpg
 ---
 # <center>给自己喜欢的歌曲填词</center>
 >*BGM: 晴天的周末在去学校补课的路上遇见了喜欢的人 - AniFace*
+{% meting "477310237" "netease" "song" %}
 
 
 晴朗的好天气 微风传来讯息

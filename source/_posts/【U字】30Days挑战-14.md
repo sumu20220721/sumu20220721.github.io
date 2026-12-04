@@ -1,8 +1,5 @@
 ---
 title: 【U字】30Days挑战-14
-music:
-  id: 429482535    # 网易云歌曲/歌单的ID
-  type: song    # song 是单曲，playlist 是歌单
 date: 2026-10-25 17:39:58
 tags: U字工事
 categories: 文手30天挑战
@@ -10,6 +7,7 @@ cover: /img/Disney.jpg
 ---
 # <center>将本命代入自己喜欢的歌曲里写作</center>
 >*BGM: I see reflections in your eyes - 木戸やすひろ/上野耕路*
+{% meting "429482535" "netease" "song" %}
 
 为什么。
 

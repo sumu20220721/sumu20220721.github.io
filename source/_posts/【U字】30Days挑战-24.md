@@ -1,8 +1,5 @@
 ---
 title: 【U字】30Days挑战-24
-music:
-  id: 433675    # 网易云歌曲/歌单的ID
-  type: song    # song 是单曲，playlist 是歌单
 date: 2026-11-06 17:40:36
 tags: U字工事
 categories: 文手30天挑战
@@ -10,6 +7,7 @@ cover: /img/Disney.jpg
 ---
 # <center>给自己的本命写首角色歌词</center>
 >*BGM: 浅草キッド - 北野武*
+{% meting "433675" "netease" "song" %}
 
 
 在隅田川看到 落花随水流
