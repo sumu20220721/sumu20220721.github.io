@@ -7,7 +7,7 @@ cover: /img/Disney.jpg
 ---
 # <center>将本命代入自己喜欢的歌曲里写作</center>
 >*BGM: I see reflections in your eyes - 木戸やすひろ/上野耕路*
-{% meting "429482535" "netease" "song" %}
+
 {% aplayer "I see reflections in your eyes" "Various Artists" "https://music.163.com/song/media/outer/url?id=429482535.mp3" %}
 
 为什么。

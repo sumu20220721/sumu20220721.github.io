@@ -7,7 +7,7 @@ cover: /img/Disney.jpg
 ---
 # <center>给自己喜欢的歌曲填词</center>
 >*BGM: 晴天的周末在去学校补课的路上遇见了喜欢的人 - AniFace*
-{% meting "477310237" "netease" "song" %}
+
 {% aplayer "晴天的周末在去学校补课的路上遇见了喜欢的人" "AniFace" "https://music.163.com/song/media/outer/url?id=477310237.mp3" %}
 
 
